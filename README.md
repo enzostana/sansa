@@ -1,6 +1,6 @@
-# SANSA Studio
+# Enzo Sá de Santana
 
-Landing page em português com Next.js 16, React 19, TypeScript, Tailwind CSS e Framer Motion.
+Site pessoal em português com Next.js, React e TypeScript. A seção Destaques reúne projetos e experiências de engenharia de dados, infraestrutura e automação.
 
 ## Desenvolvimento
 
@@ -15,14 +15,18 @@ npm run dev
 npm run build
 ```
 
-O site é exportado como arquivos estáticos em `out/`. Sirva essa pasta com qualquer hospedagem estática. O comando `next start` não se aplica ao modo de exportação estática.
+O build exporta arquivos estáticos para `out/`, incluindo um `index.html` para cada projeto. Sirva essa pasta com qualquer hospedagem estática.
 
 ## Conteúdo
 
-- `components/sansa.tsx`: seções, navegação, mockups e e-mail de contato.
-- `components/motion-effects.tsx`: animações, parallax e respeito a movimento reduzido.
-- `app/globals.css`: identidade visual e pontos de quebra responsivos.
-- `app/layout.tsx`: idioma e metadados.
-- `public/sansa-hero.webp`: arte original otimizada.
+- `app/page.tsx` reúne apresentação, trajetória e contato.
+- `lib/highlights.ts` guarda os textos, as capas, as fontes e a ordem dos projetos. O primeiro item ocupa a posição principal na home e em Destaques.
+- `public/destaques/` reúne as imagens otimizadas usadas no site.
 
-Contato: profissionalenzosa@outlook.com. Os perfis sociais estão marcados como em breve; substitua pelos links oficiais quando disponíveis. As interfaces dos produtos são demonstrações visuais, com dados ilustrativos.
+## Últimas do LinkedIn
+
+Adicione cada publicação em [content/linkedin-posts.json](content/linkedin-posts.json) com o link público (`url`), a data (`date`, em `AAAA-MM-DD`) e um trecho curto (`excerpt`). A lista é ordenada pela data e o build rejeita IDs repetidos. Publique o novo build para atualizar a página.
+
+Quando o LinkedIn oferecer **Incorporar esta publicação**, copie o endereço `src` do iframe para `embedUrl`. O campo opcional `embedHeight` ajusta a altura em pixels. Use `inlineEmbed: true` para exibir a incorporação ao chegar na publicação. Por padrão, o visitante abre a incorporação pelo botão.
+
+Posts com várias fotos podem incluir uma galeria local. Use `gallery.label` para descrever o álbum e `gallery.photos` para listar os caminhos das imagens. O link do post original aparece em todos os formatos.

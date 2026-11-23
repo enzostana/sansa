@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://pt.linkedin.com/posts/enzosa_j%C3%A1-falei-da-devfest-por-aqui-mas-essa-foto-activity-7529226490555654144-ftA4",
+    "date": "2026-11-19",
+    "excerpt": "Compartilhei uma foto da DevFest com a comunidade do Google Developer Groups.",
+    "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:activity:7529226490555654144",
+    "embedHeight": 660,
+    "inlineEmbed": true
+  },
+  {
+    "url": "https://pt.linkedin.com/posts/enzosa_orgulho-de-trabalhar-por-essa-cidade-contribuir-activity-7524566812076875776-sPkb",
+    "date": "2026-11-06",
+    "excerpt": "Na celebração do Acordo de Resultados, reencontrei colegas da Prefeitura e comemorei o reconhecimento do trabalho das equipes.",
+    "gallery": {
+      "label": "Fotos da celebração do Acordo de Resultados",
+      "photos": [
+        "/linkedin/acordo-de-resultados-1.webp",
+        "/linkedin/acordo-de-resultados-2.webp",
+        "/linkedin/acordo-de-resultados-3.webp",
+        "/linkedin/acordo-de-resultados-4.webp",
+        "/linkedin/acordo-de-resultados-5.webp",
+        "/linkedin/acordo-de-resultados-6.webp",
+        "/linkedin/acordo-de-resultados-7.webp"
+      ]
+    }
+  },
+  {
+    "url": "https://pt.linkedin.com/posts/enzosa_estar-no-rio-innovation-week-riw-%C3%A9-sempre-activity-7491141924683321344-lobN",
+    "date": "2026-08-06",
+    "excerpt": "No Rio Innovation Week, acompanhei apresentações sobre governança de dados e IA no setor público e vi um projeto do qual faço parte ganhar espaço no evento.",
+    "gallery": {
+      "label": "Fotos do Rio Innovation Week",
+      "photos": [
+        "/linkedin/rio-innovation-week-1.webp",
+        "/linkedin/rio-innovation-week-2.webp",
+        "/linkedin/rio-innovation-week-3.webp"
+      ]
+    }
+  },
+  {
+    "url": "https://pt.linkedin.com/posts/enzosa_georreferenciamento-de-placas-no-rio-activity-7262834245549608960-vQ9K",
+    "date": "2024-11-14",
+    "excerpt": "Compartilhei a conclusão das filmagens das vias no projeto de georreferenciamento de placas da CET-Rio. O post mostra a cobertura no Mapillary e descreve a próxima etapa no QGIS.",
+    "gallery": {
+      "label": "Imagens do georreferenciamento de placas na CET-Rio",
+      "photos": [
+        "/linkedin/georreferenciamento-cet-rio.webp",
+        "/destaques/mapa-cet-rio.webp"
+      ]
+    }
+  }
+]
