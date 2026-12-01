@@ -3,8 +3,8 @@ import { HighlightCard } from "@/components/highlight-card";
 import { highlights } from "@/lib/highlights";
 
 export const metadata: Metadata = {
-  title: "Destaques",
-  description: "Projetos de georreferenciamento, engenharia de dados, infraestrutura e automação de Enzo Sá de Santana.",
+  title: "Projetos",
+  description: "Projetos de engenharia de dados, georreferenciamento, infraestrutura e automação de Enzo Sá de Santana.",
 };
 
 export default function HighlightsPage() {
@@ -12,11 +12,13 @@ export default function HighlightsPage() {
 
   return (
     <main className="wrap highlights-page" id="conteudo">
-      <header className="page-heading">
-        <h1>Destaques</h1>
-        <p>Da sinalização da CET-Rio aos pipelines da assistência social. Aqui conto o que fiz em cada projeto.</p>
+      <header className="page-heading patterned-heading">
+        <div>
+          <h1>Projetos</h1>
+          <p>O que fiz em engenharia de dados, automação e infraestrutura.</p>
+        </div>
       </header>
-      <section aria-label="Projetos selecionados" className="highlights-grid">
+      <section aria-label="Lista de projetos" className="highlights-grid">
         <HighlightCard project={featured} featured />
         {otherProjects.map((project) => <HighlightCard key={project.slug} project={project} />)}
       </section>

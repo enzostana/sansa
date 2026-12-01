@@ -8,7 +8,7 @@ export function LinkedInPosts() {
 
   return (
     <section className="wrap content-section linkedin-posts" id="linkedin" aria-labelledby="linkedin-titulo">
-      <h2 id="linkedin-titulo">Últimas do LinkedIn</h2>
+      <h2 className="section-title" id="linkedin-titulo">Publicações no LinkedIn</h2>
       <ol>
         {linkedInPosts.map(({ id, url, date, dateLabel, excerpt, embedUrl, embedHeight, inlineEmbed, gallery }) => (
           <li key={id} id={`post-${id}`}>
@@ -21,7 +21,7 @@ export function LinkedInPosts() {
                 <div className="linkedin-gallery">
                   <ProjectGallery label={gallery.label}>
                     {gallery.photos.map((src, index) => (
-                      <div className="project-visual" key={src}>
+                      <div className="project-visual project-photo" key={src}>
                         <Image src={src} alt={`${gallery.label}, foto ${index + 1}`} sizes="(min-width: 48rem) 34rem, 91vw" fill />
                       </div>
                     ))}

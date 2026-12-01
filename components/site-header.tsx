@@ -1,6 +1,7 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
@@ -8,20 +9,22 @@ import { useRef, useState } from "react";
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
-  const active = usePathname().startsWith("/destaques");
+  const pathname = usePathname();
+  const viewingProjects = pathname.startsWith("/destaques");
+  const closeMenu = () => setOpen(false);
 
   return (
     <>
       <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
       <header className="site-header" onKeyDown={(event) => {
         if (event.key === "Escape" && open) {
-          setOpen(false);
+          closeMenu();
           toggle.current?.focus();
         }
       }}>
         <div className="wrap site-header-inner">
-          <Link className="brand" href="/" onClick={() => setOpen(false)}>
-            Enzo Sá<span aria-hidden="true">.</span>
+          <Link className="brand" href="/" aria-label="Início" onClick={closeMenu}>
+            <Image src="/marca/urso.svg" width={52} height={52} alt="" />
           </Link>
           <button
             className="menu-toggle"
@@ -35,17 +38,11 @@ export function SiteHeader() {
             {open ? "Fechar" : "Menu"}
           </button>
           <nav className="site-nav" id="navegacao" aria-label="Principal" data-open={open}>
-            <Link href="/" onClick={() => setOpen(false)}>Início</Link>
-            <Link
-              href="/destaques/"
-              aria-current={active ? "location" : undefined}
-              onClick={() => setOpen(false)}
-            >
-              Destaques
-            </Link>
-            <Link href="/#trajetoria" onClick={() => setOpen(false)}>Trajetória</Link>
-            <Link href="/#linkedin" onClick={() => setOpen(false)}>Publicações</Link>
-            <Link href="/#contato" onClick={() => setOpen(false)}>Contato</Link>
+            <Link href={pathname === "/" ? "/#projetos" : "/destaques/"} aria-current={viewingProjects ? "location" : undefined} onClick={closeMenu}>Projetos</Link>
+            <Link href="/#sobre" onClick={closeMenu}>Sobre</Link>
+            <Link href="/#tecnologias" onClick={closeMenu}>Tecnologias</Link>
+            <Link href="/#linkedin" onClick={closeMenu}>Publicações</Link>
+            <Link href="/#contato" onClick={closeMenu}>Contato</Link>
           </nav>
         </div>
       </header>
